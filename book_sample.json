@@ -1,0 +1,10 @@
+{
+  "bookId": 101,
+  "title": "Effective Java",
+  "author": "Joshua Bloch",
+  "isbns": ["9780134685991"],
+  "publisher": "Addison-Wesley",
+  "topic": "Java",
+  "totalCopies": 5,
+  "issuedCopies": 1
+}

@@ -1,0 +1,28 @@
+{
+  "user": {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "userName": "janedoe",
+    "email": "jane@example.com",
+    "password": "example-password",
+    "dateOfBirth": "1995-05-15",
+    "dateOfJoining": "2026-01-10",
+    "userId": 201
+  },
+  "books": [
+    {
+      "bookId": 101,
+      "title": "Effective Java",
+      "author": "Joshua Bloch",
+      "isbns": [
+        "9780134685991"
+      ],
+      "publisher": "Addison-Wesley",
+      "topic": "Java",
+      "totalCopies": 5,
+      "issuedCopies": 1
+    }
+  ],
+  "issueDate": "2026-06-01",
+  "returnDate": "2026-06-15"
+}
