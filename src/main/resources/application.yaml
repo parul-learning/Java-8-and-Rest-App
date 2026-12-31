@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Java-8-and-Rest-App
+
+
+parul:
+  learning:
+    api:
+      version: 1.0
